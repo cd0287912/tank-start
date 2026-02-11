@@ -17,7 +17,7 @@ export const Route = createRootRoute({
 				content: "width=device-width, initial-scale=1",
 			},
 			{
-				title: "Tank Star go go",
+				title: "Tank Star go go go",
 			},
 		],
 		links: [
